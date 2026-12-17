@@ -15,7 +15,7 @@ Main Finding
 Both models achieved approximately 89% test accuracy but struggled to correctly identify deceased patients. Although the final neural network achieved slightly higher deceased-class recall than logistic regression, the improvement was small. This highlights how class imbalance, missing information, and limited clinical predictors may affect predictive performance.
 
 
-## Final Results Table
+##### Final Results Table
 
 | Model | Test Accuracy | Recall (Deceased) |
 |---|---:|---:|
